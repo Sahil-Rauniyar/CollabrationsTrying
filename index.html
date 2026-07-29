@@ -75,8 +75,296 @@
         button:hover {
             background: #0056b3;
         }
+
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+
+            min-height: 100vh;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            padding: 40px;
+
+        }
+
+        .container {
+
+            width: 900px;
+
+            background: rgba(255, 255, 255, .12);
+
+            backdrop-filter: blur(15px);
+
+            border-radius: 20px;
+
+            padding: 40px;
+
+            box-shadow: 0 20px 50px rgba(0, 0, 0, .35);
+
+            color: white;
+
+            animation: fade .8s ease;
+
+        }
+
+        @keyframes fade {
+
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        .header {
+
+            text-align: center;
+
+            margin-bottom: 30px;
+
+        }
+
+        .header img {
+
+            width: 90px;
+
+            margin-bottom: 15px;
+
+        }
+
+        .header h1 {
+
+            font-size: 30px;
+
+            font-weight: 700;
+
+        }
+
+        .header h3 {
+
+            font-weight: 400;
+
+            margin-top: 5px;
+
+            color: #ddd;
+
+        }
+
+        .header p {
+
+            margin-top: 8px;
+
+            font-size: 14px;
+
+            color: #ccc;
+
+        }
+
+        form {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 20px;
+
+        }
+
+        .input-group {
+
+            display: flex;
+
+            flex-direction: column;
+
+        }
+
+        .input-group label {
+
+            margin-bottom: 8px;
+
+            font-weight: 500;
+
+        }
+
+        .input-box {
+
+            position: relative;
+
+        }
+
+        .input-box i {
+
+            position: absolute;
+
+            left: 15px;
+
+            top: 50%;
+
+            transform: translateY(-50%);
+
+            color: #666;
+
+        }
+
+        input,
+        select {
+
+            width: 100%;
+
+            padding: 14px 15px 14px 45px;
+
+            border: none;
+
+            border-radius: 10px;
+
+            font-size: 15px;
+
+            outline: none;
+
+            transition: .3s;
+
+        }
+
+        textarea {
+
+            width: 100%;
+
+            padding: 15px;
+
+            border: none;
+
+            border-radius: 10px;
+
+            resize: none;
+
+            font-size: 15px;
+
+            outline: none;
+
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+
+            box-shadow: 0 0 12px #00e5ff;
+
+            transform: scale(1.02);
+
+        }
+
+        .full {
+
+            grid-column: 1/3;
+
+        }
+
+        .gender {
+
+            display: flex;
+
+            gap: 25px;
+
+            margin-top: 10px;
+
+        }
+
+        .gender label {
+
+            font-weight: 400;
+
+        }
+
+        button {
+
+            grid-column: 1/3;
+
+            padding: 16px;
+
+            border: none;
+
+            border-radius: 50px;
+
+            background: #00c6ff;
+
+            background: linear-gradient(45deg, #00c6ff, #0072ff);
+
+            color: white;
+
+            font-size: 18px;
+
+            font-weight: 600;
+
+            cursor: pointer;
+
+            transition: .4s;
+
+        }
+
+        button:hover {
+
+            transform: translateY(-5px);
+
+            box-shadow: 0 15px 30px rgba(0, 0, 0, .4);
+
+        }
+
+        .footer {
+
+            text-align: center;
+
+            margin-top: 25px;
+
+            font-size: 14px;
+
+            color: #ddd;
+
+        }
+
+        @media(max-width:850px) {
+
+            .container {
+
+                width: 100%;
+
+            }
+
+            form {
+
+                grid-template-columns: 1fr;
+
+            }
+
+            .full,
+            button {
+
+                grid-column: 1;
+
+            }
+
+        }
     </style>
+
 </head>
+
 
 <body>
     <h1>App Collabrations Sahil (Creater)</h1>
@@ -133,10 +421,251 @@
             <button type="submit">Register</button>
 
         </form>
+    </div><br><br>
+        <div class="header">
+
+            <!-- Replace with official college logo if available -->
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="College Logo">
+
+            <h1>Baba Banda Singh Bahadur Engineering College</h1>
+
+            <h3>Fatehgarh Sahib, Punjab</h3>
+
+            <p>Student Registration Form</p>
+
+        </div>
+
+        <form>
+
+            <div class="input-group">
+
+                <label>Full Name</label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <input type="text" placeholder="Enter Full Name" required>
+
+                </div>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Roll Number</label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-id-card"></i>
+
+                    <input type="text" placeholder="Enter Roll Number">
+
+                </div>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Email Address</label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input type="email" placeholder="example@gmail.com">
+
+                </div>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Mobile Number</label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <input type="tel" placeholder="+91XXXXXXXXXX">
+
+                </div>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Date of Birth</label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-calendar"></i>
+
+                    <input type="date">
+
+                </div>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Gender</label>
+
+                <div class="gender">
+
+                    <label><input type="radio" name="gender"> Male</label>
+
+                    <label><input type="radio" name="gender"> Female</label>
+
+                    <label><input type="radio" name="gender"> Other</label>
+
+                </div>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Department</label>
+
+                <select>
+
+                    <option>Select Department</option>
+
+                    <option>Computer Science & Engineering</option>
+
+                    <option>Information Technology</option>
+
+                    <option>Electronics & Communication</option>
+
+                    <option>Electrical Engineering</option>
+
+                    <option>Mechanical Engineering</option>
+
+                    <option>Civil Engineering</option>
+
+                    <option>MBA</option>
+
+                    <option>MCA</option>
+
+                </select>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Semester</label>
+
+                <select>
+
+                    <option>Select Semester</option>
+
+                    <option>1st</option>
+
+                    <option>2nd</option>
+
+                    <option>3rd</option>
+
+                    <option>4th</option>
+
+                    <option>5th</option>
+
+                    <option>6th</option>
+
+                    <option>7th</option>
+
+                    <option>8th</option>
+
+                </select>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Admission Year</label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-calendar-days"></i>
+
+                    <input type="number" placeholder="2026">
+
+                </div>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Blood Group</label>
+
+                <select>
+
+                    <option>Select Blood Group</option>
+
+                    <option>A+</option>
+
+                    <option>A-</option>
+
+                    <option>B+</option>
+
+                    <option>B-</option>
+
+                    <option>AB+</option>
+
+                    <option>AB-</option>
+
+                    <option>O+</option>
+
+                    <option>O-</option>
+
+                </select>
+
+            </div>
+
+            <div class="input-group full">
+
+                <label>Permanent Address</label>
+
+                <textarea rows="4" placeholder="Enter Full Address"></textarea>
+
+            </div>
+
+            <div class="input-group full">
+
+                <label>Create Password</label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input type="password" placeholder="Create Password">
+
+                </div>
+
+            </div>
+
+            <button>
+
+                <i class="fa-solid fa-user-graduate"></i>
+
+                Register Now
+
+            </button>
+
+        </form>
+
+        <div class="footer">
+
+            © 2026 Baba Banda Singh Bahadur Engineering College, Fatehgarh Sahib<br>
+            Designed by <strong>Sahil Rauniyar</strong>
+
+        </div>
+
     </div>
 
 
-    <script src="script.js"></script>
+
+
+
 
 </body>
 
